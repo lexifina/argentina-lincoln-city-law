@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/lincoln/acts",
+ "path": "argentina/buenos-aires/lincoln/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Lincoln (SIBOM)",
+ "name": "Lincoln",
+ "code": "AR-B-LINCOLN",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2017-01-11 to 2017-01-11; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-01-11",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Lincoln (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
